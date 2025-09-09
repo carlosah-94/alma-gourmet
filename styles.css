@@ -1,0 +1,82 @@
+:root{
+  --brand: #0d6efd;         /* Bootstrap primary */
+  --ink: #121212;
+  --soft: #f5f7fa;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  color: var(--ink);
+}
+
+/* Espacio bajo navbar fija */
+header { margin-top: 56px; }
+
+/* Hero overlay para legibilidad */
+.hero-slide .carousel-caption{
+  background: linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.65));
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  backdrop-filter: blur(2px);
+}
+
+/* Tarjetas de features */
+.feature-card{
+  border: 1px solid rgba(0,0,0,.06);
+  border-radius: 1rem;
+  background: #fff;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.feature-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.06);
+}
+
+/* Menú cards */
+.menu-card{
+  border: 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+.menu-card img{
+  object-fit: cover;
+  height: 220px;
+}
+.menu-card .badge{
+  font-weight: 600;
+}
+
+/* CTA reserva lateral */
+.reservation-cta{
+  border: 1px dashed rgba(255,255,255,.25);
+  background-image: radial-gradient( rgba(255,255,255,.06) 1px, transparent 1px );
+  background-size: 12px 12px;
+}
+
+/* Footer */
+footer .bi-heart-fill{ color: #dc3545; }
+
+/* Utilidades pequeñas */
+.bg-body-tertiary{
+  background: var(--soft) !important;
+}
+
+/* Mejores focos para accesibilidad */
+:focus-visible{
+  outline: 3px solid rgba(13,110,253,.35);
+  outline-offset: 2px;
+}
+
+/* Ajustes responsivos */
+@media (min-width: 992px){
+  header { margin-top: 66px; }
+}
+
+/* Ajustar tamaño fijo del carrusel */
+.carousel-item img {
+  height: 630px;     
+  object-fit: cover; 
+}

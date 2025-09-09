@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alma Gourmet | Come con alma, lidera con sabor</title>
+    <meta
+      name="description"
+      content="Alma Gourmet: restaurante gourmet con experiencias culinarias únicas. Reservas, menú, catering y más."
+    />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <!-- Hoja de estilos propia -->
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <i class="bi bi-egg-fried"></i>
+          <span class="fw-bold">Alma Gourmet</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNav"
+          aria-controls="offcanvasNav"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="offcanvas offcanvas-end text-bg-dark"
+          tabindex="-1"
+          id="offcanvasNav"
+          aria-labelledby="offcanvasNavLabel"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavLabel">Menú</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="offcanvas"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+              <li class="nav-item">
+                <a class="nav-link active" href="#inicio">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#menu">Menú</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#nosotros">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#catering">Catering</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contacto">Contacto</a>
+              </li>
+              <li class="nav-item ms-lg-3">
+                <button
+                  class="btn btn-primary btn-sm"
+                  data-bs-toggle="modal"
+                  data-bs-target="#reservaModal"
+                >
+                  <i class="bi bi-calendar2-check me-1"></i> Reservar
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO / CARRUSEL -->
+    <header id="inicio" class="pt-5">
+      <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#heroCarousel"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active hero-slide">
+            <img
+              src="imagenes/img2.jpg"
+              class="d-block w-100"
+              alt="Plato gourmet elegante"
+              loading="lazy"
+            />
+            <div class="carousel-caption">
+              <h1 class="display-5 fw-bold">Alma Gourmet</h1>
+              <p class="lead mb-4">Come con alma, lidera con sabor.</p>
+              <button
+                class="btn btn-primary btn-lg"
+                data-bs-toggle="modal"
+                data-bs-target="#reservaModal"
+              >
+                Reserva ahora
+              </button>
+            </div>
+          </div>
+          <div class="carousel-item hero-slide">
+            <img
+              src="imagenes/img1.jpg"
+              class="d-block w-100"
+              alt="Mesa con degustación gourmet"
+              loading="lazy"
+            />
+            <div class="carousel-caption">
+              <h2 class="fw-semibold">Experiencia culinaria</h2>
+              <p>Ingredientes de temporada y técnicas de autor.</p>
+            </div>
+          </div>
+          <div class="carousel-item hero-slide">
+            <img
+              src="imagenes/salmon.jpg"
+              class="d-block w-100"
+              alt="Interior de restaurante con iluminación cálida"
+              loading="lazy"
+            />
+            <div class="carousel-caption">
+              <h2 class="fw-semibold">Ambiente único</h2>
+              <p>Un lugar para celebrar cada momento.</p>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="prev"
+          aria-label="Anterior"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#heroCarousel"
+          data-bs-slide="next"
+          aria-label="Siguiente"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- FEATURES / VALORES -->
+    <section class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature-card p-4 h-100 text-center">
+              <i class="bi bi-stars fs-1"></i>
+              <h3 class="h5 mt-3">Cocina de Autor</h3>
+              <p class="mb-0">
+                Recetas creativas con técnicas contemporáneas, pensadas para
+                sorprender tu paladar.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card p-4 h-100 text-center">
+              <i class="bi bi-basket2 fs-1"></i>
+              <h3 class="h5 mt-3">Ingredientes Frescos</h3>
+              <p class="mb-0">
+                Seleccionamos productos de estación, priorizando proveedores
+                locales de calidad.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature-card p-4 h-100 text-center">
+              <i class="bi bi-geo-alt fs-1"></i>
+              <h3 class="h5 mt-3">Ubicación Céntrica</h3>
+              <p class="mb-0">
+                Un ambiente cálido y elegante en el corazón de la ciudad.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENÚ (CARDS) -->
+    <section id="menu" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-6 fw-semibold">Nuestro Menú</h2>
+          <p class="text-muted">
+            Selección de platos estrella de Alma Gourmet.
+          </p>
+        </div>
+        <div class="row g-4">
+          <!-- Plato 1: salmon -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 menu-card">
+              <img
+                src="imagenes/salmonCitrico.jpg"
+                class="card-img-top"
+                alt="Salmón glaseado con cítricos"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title d-flex justify-content-between align-items-center"
+                >
+                  Salmón Cítrico <span class="badge text-bg-dark">S/ 48</span>
+                </h5>
+                <p class="card-text">
+                  Salmón glaseado, emulsión de limón y hierbas, sobre puré de
+                  coliflor.
+                </p>
+                <button
+                  class="btn btn-outline-primary btn-sm"
+                  data-bs-toggle="modal"
+                  data-bs-target="#promoModal"
+                >
+                  <i class="bi bi-percent me-1"></i> Ver promo
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Plato 2: Ravioles -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 menu-card">
+              <img
+                src="imagenes/ravioles.jpg"
+                class="card-img-top"
+                alt="Ravioles artesanales"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title d-flex justify-content-between align-items-center"
+                >
+                  Ravioles de Ricotta
+                  <span class="badge text-bg-dark">S/ 42</span>
+                </h5>
+                <p class="card-text">
+                  Pasta fresca rellena, pomodoro de la casa, albahaca y aceite
+                  de oliva.
+                </p>
+                <button
+                  class="btn btn-outline-primary btn-sm"
+                  data-bs-toggle="modal"
+                  data-bs-target="#promoModal"
+                >
+                  <i class="bi bi-percent me-1"></i> Ver promo
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Plato 3: mousse -->
+          <div class="col-sm-6 col-lg-4">
+            <div class="card h-100 menu-card">
+              <img
+                src="imagenes/mousse.jpg"
+                class="card-img-top"
+                alt="Postre de chocolate"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title d-flex justify-content-between align-items-center"
+                >
+                  Mousse de Cacao <span class="badge text-bg-dark">S/ 28</span>
+                </h5>
+                <p class="card-text">
+                  Texturas de chocolate, crocante de cacao nibs y frutos rojos.
+                </p>
+                <button
+                  class="btn btn-outline-primary btn-sm"
+                  data-bs-toggle="modal"
+                  data-bs-target="#promoModal"
+                >
+                  <i class="bi bi-percent me-1"></i> Ver promo
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tablita de precios/planes -->
+        <div class="row mt-5">
+          <div class="col-12 col-lg-8">
+            <h3 class="h4 mb-3">Recomendaciones del Chef</h3>
+            <table class="table table-hover align-middle">
+              <thead class="table-light">
+                <tr>
+                  <th>Plato</th>
+                  <th>Descripción</th>
+                  <th class="text-end">Precio</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><i class="bi bi-fire me-1"></i> Pulpo a la Brasa</td>
+                  <td>Papa andina, ají panca y aceite de oliva.</td>
+                  <td class="text-end">S/ 52</td>
+                </tr>
+                <tr>
+                  <td><i class="bi bi-leaf me-1"></i> Ensalada de Quinoa</td>
+                  <td>Quinoa tricolor, palta, cítricos y pistachos.</td>
+                  <td class="text-end">S/ 34</td>
+                </tr>
+                <tr>
+                  <td>
+                    <i class="bi bi-cup-straw me-1"></i> Limonada de Hierbabuena
+                  </td>
+                  <td>Refrescante, hecha al momento.</td>
+                  <td class="text-end">S/ 12</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="col-12 col-lg-4">
+            <div class="p-4 bg-dark text-white rounded-3 reservation-cta">
+              <h4 class="h5">
+                <i class="bi bi-calendar-heart me-2"></i>Reserva en línea
+              </h4>
+              <p class="mb-3">
+                Asegura tu mesa y vive la experiencia Alma Gourmet.
+              </p>
+              <button
+                class="btn btn-outline-light w-100"
+                data-bs-toggle="modal"
+                data-bs-target="#reservaModal"
+              >
+                Reservar ahora
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <img
+              class="img-fluid rounded-4 shadow-sm"
+              src="imagenes/equipo.jpg"
+              alt="Equipo de cocina en acción"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-6">
+            <h2 class="fw-semibold">Sobre Alma Gourmet</h2>
+            <p class="lead text-muted">
+              Somos una casa gastronómica que cree en el poder del producto y la
+              técnica. Nuestra filosofía:
+              <strong>"Come con alma, lidera con sabor".</strong>
+            </p>
+            <p>
+              Combinamos tradición con innovación para crear platos
+              contemporáneos que resaltan los sabores locales. Buscamos que cada
+              visita sea memorable.
+            </p>
+            <ul class="list-unstyled small">
+              <li class="mb-2">
+                <i class="bi bi-check2-circle me-2 text-success"></i>Atención
+                personalizada
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-check2-circle me-2 text-success"></i>Maridajes
+                seleccionados
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-check2-circle me-2 text-success"></i>Opciones
+                vegetarianas y veganas
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATERING (tabla simple de planes) -->
+    <section id="catering" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="display-6 fw-semibold">Catering y Eventos</h2>
+          <p class="text-muted">
+            Soluciones para celebraciones y reuniones corporativas.
+          </p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Plan Esencial</h5>
+                <p>Para reuniones pequeñas de 10 a 20 personas.</p>
+                <ul class="small mb-3">
+                  <li>2 entradas + 2 fondos + 1 postre</li>
+                  <li>Agua y refrescos</li>
+                  <li>Servicio en mesa</li>
+                </ul>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold">S/ 900</span>
+                  <button
+                    class="btn btn-outline-primary btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#reservaModal"
+                  >
+                    Solicitar
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-primary">
+              <div class="card-body">
+                <h5 class="card-title">Plan Premium</h5>
+                <p>Eventos de 30 a 60 personas con menú personalizado.</p>
+                <ul class="small mb-3">
+                  <li>3 entradas + 3 fondos + 2 postres</li>
+                  <li>Barra de café y tés</li>
+                  <li>Chef en sitio</li>
+                </ul>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="fw-bold">S/ 2,400</span>
+                  <button
+                    class="btn btn-primary btn-sm"
+                    data-bs-toggle="modal"
+                    data-bs-target="#reservaModal"
+                  >
+                    Solicitar
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="p-4 rounded-3 bg-body-tertiary h-100">
+              <h4 class="h5">¿Necesitas algo a medida?</h4>
+              <p class="mb-3">
+                Cuéntanos tu idea y te proponemos un menú a la altura del
+                evento.
+              </p>
+              <button
+                class="btn btn-dark"
+                data-bs-toggle="modal"
+                data-bs-target="#reservaModal"
+              >
+                <i class="bi bi-chat-text me-2"></i>Hablar con un asesor
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-5 bg-dark text-white">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <h2 class="fw-semibold">Contáctanos</h2>
+            <p class="text-white-50">
+              ¿Reservas, eventos o consultas? Escríbenos y te responderemos
+              pronto.
+            </p>
+
+            <form class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  class="form-control"
+                  placeholder="Tu nombre"
+                  required
+                />
+                <div class="invalid-feedback">Ingresa tu nombre.</div>
+              </div>
+              <div class="mb-3">
+                <label for="correo" class="form-label">Correo</label>
+                <input
+                  type="email"
+                  id="correo"
+                  class="form-control"
+                  placeholder="tucorreo@ejemplo.com"
+                  required
+                />
+                <div class="invalid-feedback">Ingresa un correo válido.</div>
+              </div>
+              <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea
+                  id="mensaje"
+                  class="form-control"
+                  rows="4"
+                  placeholder="Cuéntanos tu consulta"
+                  required
+                ></textarea>
+                <div class="invalid-feedback">Escribe un mensaje.</div>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <i class="bi bi-send me-1"></i> Enviar
+              </button>
+            </form>
+          </div>
+          <div class="col-lg-6">
+            <div class="p-4 rounded-3 bg-opacity-25 bg-light text-white-50">
+              <h3 class="h5 text-white">Horarios</h3>
+              <p class="mb-1">Lun - Sáb: 12:00 - 23:00</p>
+              <p class="mb-4">Dom: 12:00 - 18:00</p>
+
+              <h3 class="h5 text-white">Ubicación</h3>
+              <p class="mb-1">Av. Sabor 123, Centro</p>
+              <p class="mb-4">Lima, Perú</p>
+
+              <h3 class="h5 text-white">Redes</h3>
+              <div class="d-flex gap-3 fs-4">
+                <a class="link-light" href="#" aria-label="Instagram"
+                  ><i class="bi bi-instagram"></i
+                ></a>
+                <a class="link-light" href="#" aria-label="Facebook"
+                  ><i class="bi bi-facebook"></i
+                ></a>
+                <a class="link-light" href="#" aria-label="TikTok"
+                  ><i class="bi bi-tiktok"></i
+                ></a>
+                <a class="link-light" href="#" aria-label="WhatsApp"
+                  ><i class="bi bi-whatsapp"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 bg-black text-white-50">
+      <div
+        class="container d-flex flex-column flex-lg-row align-items-center justify-content-between gap-2"
+      >
+        <small
+          >© <span id="year"></span> Alma Gourmet. Todos los derechos
+          reservados.</small
+        >
+        <small>Hecho con <i class="bi bi-heart-fill"></i> y Bootstrap.</small>
+      </div>
+    </footer>
+
+    <!-- MODAL: Reserva -->
+    <div
+      class="modal fade"
+      id="reservaModal"
+      tabindex="-1"
+      aria-labelledby="reservaModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <form class="modal-content needs-validation" novalidate>
+          <div class="modal-header">
+            <h5 class="modal-title" id="reservaModalLabel">
+              <i class="bi bi-calendar2-check me-2"></i>Reserva tu mesa
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label" for="reservaNombre">Nombre</label>
+              <input
+                id="reservaNombre"
+                type="text"
+                class="form-control"
+                required
+              />
+              <div class="invalid-feedback">Ingresa tu nombre.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="reservaPersonas">Personas</label>
+              <input
+                id="reservaPersonas"
+                type="number"
+                min="1"
+                class="form-control"
+                required
+              />
+              <div class="invalid-feedback">Indica el número de personas.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="reservaFecha">Fecha</label>
+              <input
+                id="reservaFecha"
+                type="date"
+                class="form-control"
+                required
+              />
+              <div class="invalid-feedback">Selecciona una fecha.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="reservaHora">Hora</label>
+              <input
+                id="reservaHora"
+                type="time"
+                class="form-control"
+                required
+              />
+              <div class="invalid-feedback">Selecciona una hora.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button
+              class="btn btn-secondary"
+              type="button"
+              data-bs-dismiss="modal"
+            >
+              Cancelar
+            </button>
+            <button class="btn btn-primary" type="submit">Confirmar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL: Promociones -->
+    <div
+      class="modal fade"
+      id="promoModal"
+      tabindex="-1"
+      aria-labelledby="promoModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" id="promoModalLabel">
+              <i class="bi bi-gift me-2"></i>Promoción del Mes
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p class="mb-1">
+              <strong>2×1 en postres</strong> de lunes a jueves después de las
+              8:00 pm.
+            </p>
+            <small class="text-muted"
+              >Aplican términos y condiciones. Promoción válida todo el
+              mes.</small
+            >
+          </div>
+          <div class="modal-footer border-0">
+            <button
+              class="btn btn-outline-primary"
+              data-bs-target="#reservaModal"
+              data-bs-toggle="modal"
+            >
+              Reservar ahora
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS (bundle incluye Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS externo para validación y utilidades -->
+    <script src="script.js"></script>
+  </body>
+</html>
